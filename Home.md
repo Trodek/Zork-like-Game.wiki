@@ -14,5 +14,5 @@ To get this parts, you will need the Liceu key hidden in one of the cars surroun
 
 Be careful to not enter the dark tunnels of station without light or maybe you will get scared. To reach the hanging bag in Sagrada Familia you need to throw something like one of the balls from the net full of balls that was in Camp Nou. And when you got all the pieces maybe take some cement from the harbour to put them together is not a bad idea.
 
-But remember! You are still human and you need to [eat healthy food](hunger system) to be able to continue your journey! So you will find different types of meal in different places (tip: remember to cook it!).
+But remember! You are still human and you need to [eat healthy food](Special feature) to be able to continue your journey! So you will find different types of meal in different places (tip: remember to cook it!).
 
