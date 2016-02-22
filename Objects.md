@@ -24,4 +24,4 @@ Sants: chocolate bar, drake paw (only visible if lantern is on)
 
 Camp Nou: bench, drake paw (under bench), net full of balls (must be cut with the knife)
 
-(Back Home)[Home]
+[Back Home](Home)
