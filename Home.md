@@ -6,7 +6,7 @@ You are in the skin of Marc, you wake up in your bedroom and realize you are alo
 
 The mystery you are experimented is based in Gaudi’s world. The dragon statue disappeared from Parc Güell and you must find it to scape.
 
-In order to do that you must find the 7 pieces of the dragon hidden in the map.
+In order to do that you must find the 7 pieces of the dragon hidden in the [map](Game map).
 
 The body is inside a piano in the Liceu theatre. The head is inside a crown in the Montjuic palace. The tail is in a chest hidden in Parc de la Ciutadella and the paws are in Camp Nou (under players bench), Sants (hidden in the dark tunnels), a car (in Plaça Glories) and in Sagrada Familia (where the bag hanging from the tower isn’t maybe the more strange thing).
 
