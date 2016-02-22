@@ -8,4 +8,4 @@ Cereals: 10, water: 5, popcorn: 8, cooked meat: 15, cooked fish: 15, cooked pota
 
 If you enter to the Sants tunnels without the lantern turned on you will be scared for the following 15 steps and consume double food.
 
- [back Home](Home)
+ [Back Home](Home)
