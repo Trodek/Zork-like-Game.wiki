@@ -1,4 +1,4 @@
-#Welcome to the Zork-like-Game wiki!
+#Welcome to the Zork-like Game wiki!
 
 The story is based in a strange phenomenon that Marc, a 19 years old student that lives in Barcelona, experimented. He was tired of the same routine and wishes to be alone and do what he pleases, but sometimes, your dreams can become true and your worst nightmare.
 
